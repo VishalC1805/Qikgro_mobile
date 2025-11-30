@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "qikgro",
+    "slug": "qikgro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/QG-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4267b2"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.qikgro"
+    },
+    "web": {
+      "favicon": ""
+    },
+    "plugins": ["expo-secure-store"],
+    "extra": {
+      "eas": {
+        "projectId": "80d75e26-bad6-447e-a03c-b159fb8be61d"
+      }
+    }
+  }
+}
